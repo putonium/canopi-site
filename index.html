@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Canopi — Shop management software for Alberta's forestry industry. Track work orders, parts inventory, and equipment maintenance in one place.">
+  <meta property="og:title" content="Canopi — Forestry Shop Management">
+  <meta property="og:description" content="Keep your forestry equipment running. Work orders, parts inventory, and asset maintenance built for Alberta operations.">
+  <meta property="og:type" content="website">
+  <title>Canopi — Forestry Shop Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVBAR
+       ===================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__brand">
+        <svg class="navbar__logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Trunk -->
+          <rect x="14" y="22" width="4" height="7" rx="1.5" fill="hsl(120, 44%, 53%)"/>
+          <!-- Back canopy layer -->
+          <path d="M3 23 L16 4 L29 23 Z" fill="hsl(210, 98%, 48%)" opacity="0.25"/>
+          <!-- Middle canopy layer -->
+          <path d="M6 20 L16 4 L26 20 Z" fill="hsl(210, 98%, 48%)" opacity="0.5"/>
+          <!-- Top canopy layer -->
+          <path d="M9 18 L16 5 L23 18 Z" fill="hsl(120, 44%, 53%)"/>
+        </svg>
+        <span>Canopi</span>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#modules">Platform</a></li>
+        <li><a href="#industries">Industries</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--ghost">Sign In</a>
+        <a href="#cta" class="btn btn--primary">Get Started</a>
+      </div>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       HERO
+       ===================================================== -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__badge">
+        <span class="badge badge--green">Alberta</span>
+        Built for forestry operations across Western Canada
+      </div>
+
+      <h1 class="hero__headline">
+        Keep your forestry<br>
+        equipment <span class="text-gradient">running.</span>
+      </h1>
+
+      <p class="hero__subtext">
+        Canopi gives Alberta shop managers one place to track work orders, parts inventory, and
+        equipment maintenance — so your crew spends less time searching and more time turning wrenches.
+      </p>
+
+      <div class="hero__ctas">
+        <a href="#cta" class="btn btn--primary btn--lg">Start Free Trial</a>
+        <a href="#cta" class="btn btn--outline btn--lg">Book a Demo</a>
+      </div>
+
+      <p class="hero__fine-print">No credit card required &nbsp;·&nbsp; Free 14-day trial</p>
+
+      <!-- CSS-only Dashboard Mockup -->
+      <div class="hero__mockup">
+        <div class="mock-browser-bar">
+          <div class="mock-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mock-address"></div>
+        </div>
+        <div class="mock-screen">
+          <div class="mock-sidebar">
+            <div class="mock-sidebar-icon active"></div>
+            <div class="mock-sidebar-icon"></div>
+            <div class="mock-sidebar-icon"></div>
+            <div class="mock-sidebar-icon"></div>
+            <div class="mock-sidebar-icon"></div>
+          </div>
+          <div class="mock-main">
+            <div class="mock-header-row">
+              <div class="mock-page-title"></div>
+              <div class="mock-btn-placeholder"></div>
+            </div>
+            <div class="mock-stat-row">
+              <div class="mock-stat-card">
+                <div class="mock-stat-label"></div>
+                <div class="mock-stat-value"></div>
+                <span class="mock-stat-chip open"></span>
+              </div>
+              <div class="mock-stat-card">
+                <div class="mock-stat-label"></div>
+                <div class="mock-stat-value"></div>
+                <span class="mock-stat-chip low"></span>
+              </div>
+            </div>
+            <div class="mock-table-card">
+              <div class="mock-table-head">
+                <div class="mock-th"></div>
+                <div class="mock-th"></div>
+                <div class="mock-th"></div>
+                <div class="mock-th"></div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-td"></div>
+                <div class="mock-td"></div>
+                <div class="mock-td"><span class="mock-status-pill pill-open"></span></div>
+                <div class="mock-td"></div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-td"></div>
+                <div class="mock-td"></div>
+                <div class="mock-td"><span class="mock-status-pill pill-inprogress"></span></div>
+                <div class="mock-td"></div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-td"></div>
+                <div class="mock-td"></div>
+                <div class="mock-td"><span class="mock-status-pill pill-completed"></span></div>
+                <div class="mock-td"></div>
+              </div>
+              <div class="mock-table-row">
+                <div class="mock-td"></div>
+                <div class="mock-td"></div>
+                <div class="mock-td"><span class="mock-status-pill pill-closed"></span></div>
+                <div class="mock-td"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FEATURES OVERVIEW
+       ===================================================== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Why Canopi</span>
+        <h2>Everything your shop needs.<br>Nothing it doesn't.</h2>
+        <p class="section-subtext">
+          Replace whiteboards and spreadsheets with a single system built around
+          how forestry maintenance shops actually work.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        <!-- Work Orders -->
+        <div class="feature-card">
+          <div class="feature-card__icon icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+              <rect x="9" y="3" width="6" height="4" rx="1"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>End-to-End Work Orders</h3>
+          <p>Open, assign, track time, attach photos, and close work orders with a complete audit trail — from the first report to the last signature.</p>
+        </div>
+
+        <!-- Parts -->
+        <div class="feature-card">
+          <div class="feature-card__icon icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+              <path d="m3.3 7 8.7 5 8.7-5"/>
+              <path d="M12 22V12"/>
+            </svg>
+          </div>
+          <h3>Smart Parts Inventory</h3>
+          <p>Real-time stock levels, automatic reorder alerts, supplier pricing, bulk CSV import, and a structured receiving workflow — all in one place.</p>
+        </div>
+
+        <!-- Assets -->
+        <div class="feature-card">
+          <div class="feature-card__icon icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17H5"/>
+              <path d="M6.5 17v-2l-2-5H16l2 5v2"/>
+              <circle cx="7.5" cy="17.5" r="1.5"/>
+              <circle cx="16.5" cy="17.5" r="1.5"/>
+              <path d="M11 9V4l4 2-4 3z"/>
+            </svg>
+          </div>
+          <h3>Asset & Equipment Tracking</h3>
+          <p>Track every piece of iron by hours or kilometres. Schedule interval-based preventive maintenance and see complete service histories per unit.</p>
+        </div>
+
+        <!-- Access Control -->
+        <div class="feature-card">
+          <div class="feature-card__icon icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Role-Based Access</h3>
+          <p>Shop managers, technicians, and admins each see exactly what they need. Division-level scoping keeps multi-site operations clean and secure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       MODULE DEEP DIVES
+       ===================================================== -->
+  <section class="modules" id="modules">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Platform</span>
+        <h2>Three modules. One system.</h2>
+        <p class="section-subtext">
+          Work orders, parts, and assets are fully connected — so closing a work order
+          automatically deducts parts from inventory and logs hours to the asset.
+        </p>
+      </div>
+
+      <!-- Work Orders Row (visual right) -->
+      <div class="module-row">
+        <div class="module-row__content">
+          <span class="eyebrow">Work Orders</span>
+          <h3>From breakdown to back on the road — nothing falls through the cracks</h3>
+          <ul class="feature-list">
+            <li>Full status lifecycle: Open, In Progress, Completed, Closed</li>
+            <li>Time tracking per technician per work order</li>
+            <li>Photo and document attachments (PDFs, images)</li>
+            <li>Task checklists within each order</li>
+            <li>Parts used linked directly to inventory deductions</li>
+            <li>Full cost summary per work order</li>
+          </ul>
+        </div>
+        <div class="module-row__visual">
+          <div class="mock-card">
+            <div class="mock-card__header">
+              <span class="chip chip-progress">In Progress</span>
+              <span class="mock-card__title">WO-2024-0412</span>
+              <span class="mock-card__sub">Updated 2h ago</span>
+            </div>
+            <div class="mock-timeline">
+              <div class="tl-step">
+                <div class="tl-dot"></div>
+                <span class="tl-label">Open</span>
+              </div>
+              <div class="tl-step">
+                <div class="tl-dot"></div>
+                <span class="tl-label">In Progress</span>
+              </div>
+              <div class="tl-step inactive">
+                <div class="tl-dot"></div>
+                <span class="tl-label">Completed</span>
+              </div>
+              <div class="tl-step inactive">
+                <div class="tl-dot"></div>
+                <span class="tl-label">Closed</span>
+              </div>
+            </div>
+            <div class="mock-meta">
+              <div class="mock-meta-row">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17H5M6.5 17v-2l-2-5H16l2 5v2"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
+                <strong>Unit 14</strong> — Tigercat 620H Skidder
+              </div>
+              <div class="mock-meta-row">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                <strong>Assigned:</strong> D. Kowalski
+              </div>
+              <div class="mock-meta-row">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <strong>Time Logged:</strong> 4.5 hrs
+              </div>
+              <div class="mock-meta-row">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8"/></svg>
+                <strong>Parts Used:</strong> Hydraulic Filter × 2
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parts Row (visual left / flipped) -->
+      <div class="module-row flipped">
+        <div class="module-row__visual">
+          <div class="mock-card">
+            <div class="mock-card__header">
+              <span class="mock-card__title">Parts Inventory</span>
+              <span class="mock-card__sub">Main Shop — 3 items low</span>
+            </div>
+            <div class="mock-parts-table">
+              <div class="mock-parts-thead">
+                <span class="col-part">Part Name</span>
+                <span class="col-stock">Stock</span>
+                <span class="col-loc">Location</span>
+                <span class="col-status">Status</span>
+              </div>
+              <div class="mock-parts-row">
+                <span class="col-part">Hydraulic Filter</span>
+                <span class="col-stock">14</span>
+                <span class="col-loc">Shelf A-3</span>
+                <span class="col-status"><span class="chip chip-ok">OK</span></span>
+              </div>
+              <div class="mock-parts-row">
+                <span class="col-part">Saw Chain 72" </span>
+                <span class="col-stock">2</span>
+                <span class="col-loc">Shelf B-1</span>
+                <span class="col-status"><span class="chip chip-low">Low</span></span>
+              </div>
+              <div class="mock-parts-row">
+                <span class="col-part">Skidder Track Pad</span>
+                <span class="col-stock">6</span>
+                <span class="col-loc">Rack C-2</span>
+                <span class="col-status"><span class="chip chip-ok">OK</span></span>
+              </div>
+              <div class="mock-parts-row">
+                <span class="col-part">Engine Oil Filter</span>
+                <span class="col-stock">1</span>
+                <span class="col-loc">Shelf A-1</span>
+                <span class="col-status"><span class="chip chip-low">Low</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="module-row__content">
+          <span class="eyebrow">Parts &amp; Inventory</span>
+          <h3>Know exactly what you have — and what you need to order</h3>
+          <ul class="feature-list">
+            <li>Real-time stock levels across multiple storage locations</li>
+            <li>Automatic low-stock alerts with reorder point thresholds</li>
+            <li>Supplier database with per-supplier pricing and lead times</li>
+            <li>Bulk CSV import for initial setup or large orders</li>
+            <li>Structured receiving workflow to update stock on arrival</li>
+            <li>Full inventory ledger — every receipt, usage, and adjustment</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Asset Row (visual right) -->
+      <div class="module-row">
+        <div class="module-row__content">
+          <span class="eyebrow">Asset Management</span>
+          <h3>Scheduled maintenance that runs itself — before things break</h3>
+          <ul class="feature-list">
+            <li>Track any piece of equipment by engine hours or kilometres</li>
+            <li>Interval-based PM schedules (oil change every 250 hrs, etc.)</li>
+            <li>Maintenance due alerts before intervals are reached</li>
+            <li>Complete service history per asset — every repair on record</li>
+            <li>Link work orders directly to assets for full cost tracking</li>
+            <li>Photo attachments and custom asset details</li>
+          </ul>
+        </div>
+        <div class="module-row__visual">
+          <div class="mock-card">
+            <div class="mock-asset-header">
+              <div>
+                <div class="mock-asset-title">Unit 14 — Tigercat 620H Skidder</div>
+                <div class="mock-asset-sub">SN: TC620H-2019-00841</div>
+              </div>
+              <span class="chip chip-due">PM Due</span>
+            </div>
+            <div class="mock-progress-section">
+              <div class="mock-progress-item">
+                <div class="mock-progress-label">
+                  <span>Engine Oil Change</span>
+                  <span>218 / 250 hrs</span>
+                </div>
+                <div class="mock-progress-bar">
+                  <div class="mock-progress-fill warn" style="width: 87%"></div>
+                </div>
+              </div>
+              <div class="mock-progress-item">
+                <div class="mock-progress-label">
+                  <span>Hydraulic Service</span>
+                  <span>410 / 1000 hrs</span>
+                </div>
+                <div class="mock-progress-bar">
+                  <div class="mock-progress-fill ok" style="width: 41%"></div>
+                </div>
+              </div>
+              <div class="mock-progress-item">
+                <div class="mock-progress-label">
+                  <span>Track Inspection</span>
+                  <span>48 / 500 hrs</span>
+                </div>
+                <div class="mock-progress-bar">
+                  <div class="mock-progress-fill ok" style="width: 10%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="mock-asset-stats">
+              <div class="mock-stat-item">
+                <strong>4,218 hrs</strong>
+                Engine Hours
+              </div>
+              <div class="mock-stat-item">
+                <strong>9</strong>
+                Work Orders
+              </div>
+              <div class="mock-stat-item">
+                <strong>$12,440</strong>
+                Total Cost
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       INDUSTRIES
+       ===================================================== -->
+  <section class="industries" id="industries">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Who It's For</span>
+        <h2>Built for Alberta forestry operations</h2>
+        <p class="section-subtext">
+          From the cutblock to the mill, Canopi is designed around the equipment and workflows
+          that keep Alberta's forestry industry moving.
+        </p>
+      </div>
+
+      <div class="industries__grid">
+        <div class="industry-card">
+          <div class="industry-card__icon">🌲</div>
+          <h4>Logging &amp; Timber Harvesting</h4>
+          <p>Feller bunchers, skidders, forwarders, and harvesters. Track all your iron in one shop system and stay ahead of breakdowns in the bush.</p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-card__icon">🚛</div>
+          <h4>Log Hauling &amp; Transport</h4>
+          <p>Log trucks, B-trains, and loaders. Work orders and PM schedules that keep your fleet moving from cutblock to mill without delays.</p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-card__icon">🏭</div>
+          <h4>Sawmill &amp; Processing</h4>
+          <p>Mill equipment, conveyors, debarkers, and bandsaws. Parts inventory and maintenance history at your fingertips, shift after shift.</p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-card__icon">🔧</div>
+          <h4>Equipment Dealers &amp; Service Shops</h4>
+          <p>Manage incoming work orders, track parts usage per repair, and give your techs a clean system for every job — from chainsaw to harvester head.</p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-card__icon">🌾</div>
+          <h4>Biomass &amp; Chipping Operations</h4>
+          <p>Chippers, grinders, and chip vans. Interval-based maintenance scheduling by hours keeps your processing equipment in spec.</p>
+        </div>
+        <div class="industry-card">
+          <div class="industry-card__icon">🏕️</div>
+          <h4>Remote Camp &amp; Multi-Site Ops</h4>
+          <p>Multi-division access control means your main shop, satellite shops, and camp mechanics all stay in sync without stepping on each other.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       TESTIMONIALS
+       ===================================================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">From the Field</span>
+        <h2>What Alberta shop managers are saying</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>
+            "We went from a whiteboard and binders to having every work order tracked with parts usage and time. Our equipment downtime dropped noticeably in the first month."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">DK</div>
+            <div>
+              <strong>D. Kowalski</strong>
+              <span>Shop Manager, Northern Timber Operations Ltd.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>
+            "The parts inventory alone was worth it. I used to run out of filters mid-shift. Now I get an alert before I'm even close to low stock and can order in time."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RS</div>
+            <div>
+              <strong>R. Simard</strong>
+              <span>Lead Mechanic, Boreal Harvesting Inc.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote>
+            "Running three crews across two sites used to mean constant phone calls. Now every tech logs their own work orders and I can see everything from the office or my phone."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MT</div>
+            <div>
+              <strong>M. Tremblay</strong>
+              <span>Operations Manager, Clearwater Logging Co.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CTA SECTION
+       ===================================================== -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-section__inner">
+        <span class="eyebrow eyebrow--light">Get Started Today</span>
+        <h2>Your shop. Your equipment. Under control.</h2>
+        <p>
+          Join forestry operations across Alberta already using Canopi to reduce
+          downtime, control parts costs, and close work orders faster.
+        </p>
+        <div class="cta-section__buttons">
+          <a href="#" class="btn btn--white btn--lg">Start Free Trial</a>
+          <a href="#" class="btn btn--outline-white btn--lg">Talk to Sales</a>
+        </div>
+        <p class="cta-section__fine-print">No credit card required &nbsp;·&nbsp; Free 14-day trial &nbsp;·&nbsp; Cancel anytime</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__brand-name">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="14" y="22" width="4" height="7" rx="1.5" fill="hsl(120, 44%, 53%)"/>
+            <path d="M3 23 L16 4 L29 23 Z" fill="hsl(210, 98%, 48%)" opacity="0.25"/>
+            <path d="M6 20 L16 4 L26 20 Z" fill="hsl(210, 98%, 48%)" opacity="0.5"/>
+            <path d="M9 18 L16 5 L23 18 Z" fill="hsl(120, 44%, 53%)"/>
+          </svg>
+          Canopi
+        </div>
+        <p>Shop management software for Alberta's forestry industry.</p>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#modules">Work Orders</a></li>
+            <li><a href="#modules">Parts Inventory</a></li>
+            <li><a href="#modules">Asset Management</a></li>
+            <li><a href="#features">Features</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Industries</h5>
+          <ul>
+            <li><a href="#industries">Logging &amp; Harvesting</a></li>
+            <li><a href="#industries">Log Hauling</a></li>
+            <li><a href="#industries">Sawmill &amp; Processing</a></li>
+            <li><a href="#industries">Service Shops</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 Canopi. All rights reserved. Built for Alberta's forestry industry.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
